@@ -2,13 +2,14 @@ import { useState } from 'react'
 import { C, couple } from '../config'
 import frameImg from '../assets/jabezwedcard.avif' // Adjust path to match your folder structure
 
-export default function Intro({ onDone }) {
+export default function Intro({ onDone, onOpenEnvelope }) {
   const [open, setOpen] = useState(false)
   const [gone, setGone] = useState(false)
 
   const tap = () => {
     if (open) return
     setOpen(true)
+    onOpenEnvelope?.()
     setTimeout(() => {
       setGone(true)
       onDone()
@@ -43,7 +44,7 @@ export default function Intro({ onDone }) {
           <div className="flap" />
           <div className="seal">{C.initials}</div>
         </div>
-        <div className="hint">Tap the seal to open</div>
+        <div className="hint" onClick={tap} style={{ cursor: 'pointer' }}>Tap the seal to open</div>
       </div>
     </div>
   )

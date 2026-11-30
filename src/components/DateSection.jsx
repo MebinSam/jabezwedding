@@ -22,7 +22,7 @@ function Scratch({ boom }) {
     const d = g.getImageData(0, 0, 480, 240).data
     let c = 0
     for (let i = 3; i < d.length; i += 64) if (d[i] === 0) c++
-    if (c / (d.length / 64) > 0.5) { s.current.done = true; setGone(true); boom(90) }
+    if (c / (d.length / 64) > 0.1) { s.current.done = true; setGone(true); boom(60) }
   }
   const scratch = e => {
     const st = s.current

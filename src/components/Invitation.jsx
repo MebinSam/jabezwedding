@@ -10,7 +10,9 @@ export default function Invitation() {
       <Rv as="p" className="to" d={0.24}>Together with their families</Rv>
       <Rv className="nm">{g.first}</Rv>
       <Rv className="full">{g.rest}</Rv>
-      <Rv as="p" className="par" style={{ marginTop: 0 }}><small>Son of</small>{g.father} &amp; {g.mother}</Rv>
+<Rv as="p" className="par" style={{ marginTop: 14 }}>
+  <small>Son of</small>{g.father} &amp; {g.mother}
+</Rv>
       <Rv className="amp">and</Rv>
       <Rv className="nm" d={0.36}>{b.first}</Rv>
       <Rv className="full">{b.rest}</Rv>
