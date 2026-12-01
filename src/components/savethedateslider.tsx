@@ -3,7 +3,7 @@ import { motion } from "motion/react";
 import { ChevronLeft, ChevronRight, Heart } from "lucide-react";
 
 import dsc03031 from "../assets/DSC03031.jpg";
-import dsc03216 from "../assets/DSC03216.JPG";
+// import dsc03216 from "../assets/DSC03216.JPG";
 import dsc03221 from "../assets/DSC03221.JPG";
 import dsc03440 from "../assets/DSC03440.jpg";
 import dsc04650 from "../assets/DSC04650.JPG";
@@ -11,7 +11,7 @@ import dsc05241 from "../assets/DSC05241.JPG";
 import dsc07010 from "../assets/DSC07010.jpg";
 import dsc08436 from "../assets/DSC08436.jpg";
 import dsc08464 from "../assets/DSC08464.jpg";
-import dsc03454 from "../assets/DSC03454.jpg";
+import future from "../assets/futuretogether.jpeg"
 
 interface SlidePhoto {
   id: number;
@@ -22,7 +22,7 @@ interface SlidePhoto {
 
 const PHOTOS: SlidePhoto[] = [
   { id: 1, url: dsc03031, caption: "We said Yes!", tag: "Engagement" },
-  { id: 2, url: dsc03454, caption: "A future together", tag: "Save the date" },
+  { id: 2, url: future, caption: "A future together", tag: "Save the date" },
   { id: 3, url: dsc03221, caption: "The Journey Begins", tag: "Save the date" },
   { id: 4, url: dsc03440, caption: "Love before Christ", tag: "Engagement" },
   { id: 5, url: dsc04650, caption: "Two bodies One soul", tag: "Two become one" },
