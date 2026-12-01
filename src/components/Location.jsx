@@ -1,5 +1,5 @@
 import Rv from './Rv'
-import { C, couple } from '../config'
+import { bestwishes, C} from '../config'
 
 export default function Location() {
   return (
@@ -11,7 +11,7 @@ export default function Location() {
         <p>{C.addr1}<br />{C.addr2}<br /><b>{C.weekday}, {C.dateText} · {C.timeText}</b></p>
         <a className="btn" target="_blank" rel="noopener" href={C.mapsUrl}>Get directions</a>
       </Rv>
-      <Rv className="foot">With love and blessings,<b>{couple}</b></Rv>
+      <Rv className="foot">With Love & Best Regards From,<b>{bestwishes}</b></Rv>
     </section>
   )
 }
