@@ -122,3 +122,273 @@ section{padding:56px 24px 40px}
   align-items: center;
   justify-content: center;
 }
+
+/* 3. Music Player Floating Button */
+.music-toggle {
+  position: fixed;
+  top: max(16px, env(safe-area-inset-top, 16px));
+  right: 16px;
+  right: max(16px, calc((100vw - 460px) / 2 + 16px));
+  right: max(16px, calc((100% - 460px) / 2 + 16px));
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 13px 0 11px;
+  border-radius: 9999px;
+  cursor: pointer;
+  user-select: none;
+  font-family: Montserrat, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  outline: none;
+}
+
+.music-toggle:hover {
+  transform: translateY(-2px) scale(1.03);
+}
+
+.music-toggle:active {
+  transform: translateY(1px) scale(0.97);
+}
+
+/* Playing State: Royal purple gradient with gold border and glow */
+.music-toggle.playing {
+  background: linear-gradient(135deg, #7c45b8 0%, #4e2282 100%);
+  color: #fff;
+  border: 1.5px solid var(--gd);
+  box-shadow: 0 6px 18px rgba(107, 63, 160, 0.38), 0 0 12px rgba(201, 169, 106, 0.45);
+}
+
+.music-toggle.playing .music-icon-wrap {
+  color: var(--gd);
+}
+
+.music-toggle.playing .music-text {
+  color: #faf7ff;
+}
+
+/* Paused State: Frosted ivory/white with lavender border and purple text */
+.music-toggle.paused {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--pu);
+  border: 1.5px solid #d4c0ee;
+  box-shadow: 0 4px 14px rgba(59, 31, 99, 0.18);
+}
+
+.music-toggle.paused .music-icon-wrap {
+  color: #8a76a8;
+}
+
+.music-toggle.paused .music-text {
+  color: var(--pu);
+}
+
+.music-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.music-toggle.playing .music-icon-spin {
+  animation: musicSpin 4.5s linear infinite;
+}
+
+@keyframes musicSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Equalizer sound bars */
+.music-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2.5px;
+  height: 13px;
+  margin-left: 2px;
+}
+
+.music-bar {
+  width: 2.5px;
+  border-radius: 2px;
+  transition: height 0.25s ease, background-color 0.3s ease;
+}
+
+.music-toggle.playing .music-bar {
+  background-color: var(--gd);
+}
+
+.music-toggle.playing .music-bar:nth-child(1) {
+  animation: soundBar1 0.75s ease-in-out infinite alternate;
+}
+
+.music-toggle.playing .music-bar:nth-child(2) {
+  animation: soundBar2 0.55s ease-in-out infinite alternate 0.15s;
+}
+
+.music-toggle.playing .music-bar:nth-child(3) {
+  animation: soundBar3 0.85s ease-in-out infinite alternate 0.3s;
+}
+
+.music-toggle.paused .music-bar {
+  background-color: #baa7d3;
+  height: 3px !important;
+  animation: none !important;
+}
+
+@keyframes soundBar1 {
+  0% { height: 3px; }
+  100% { height: 12px; }
+}
+
+@keyframes soundBar2 {
+  0% { height: 13px; }
+  100% { height: 4px; }
+}
+
+@keyframes soundBar3 {
+  0% { height: 4px; }
+  100% { height: 11px; }
+}
+
+/* 3. Music Player Floating Button */
+.music-toggle {
+  position: fixed;
+  top: max(16px, env(safe-area-inset-top, 16px));
+  right: 16px;
+  right: max(16px, calc((100vw - 460px) / 2 + 16px));
+  right: max(16px, calc((100% - 460px) / 2 + 16px));
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 13px 0 11px;
+  border-radius: 9999px;
+  cursor: pointer;
+  user-select: none;
+  font-family: Montserrat, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  outline: none;
+}
+
+.music-toggle:hover {
+  transform: translateY(-2px) scale(1.03);
+}
+
+.music-toggle:active {
+  transform: translateY(1px) scale(0.97);
+}
+
+/* Playing State: Royal purple gradient with gold border and glow */
+.music-toggle.playing {
+  background: linear-gradient(135deg, #7c45b8 0%, #4e2282 100%);
+  color: #fff;
+  border: 1.5px solid var(--gd);
+  box-shadow: 0 6px 18px rgba(107, 63, 160, 0.38), 0 0 12px rgba(201, 169, 106, 0.45);
+}
+
+.music-toggle.playing .music-icon-wrap {
+  color: var(--gd);
+}
+
+.music-toggle.playing .music-text {
+  color: #faf7ff;
+}
+
+/* Paused State: Frosted ivory/white with lavender border and purple text */
+.music-toggle.paused {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--pu);
+  border: 1.5px solid #d4c0ee;
+  box-shadow: 0 4px 14px rgba(59, 31, 99, 0.18);
+}
+
+.music-toggle.paused .music-icon-wrap {
+  color: #8a76a8;
+}
+
+.music-toggle.paused .music-text {
+  color: var(--pu);
+}
+
+.music-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.music-toggle.playing .music-icon-spin {
+  animation: musicSpin 4.5s linear infinite;
+}
+
+@keyframes musicSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Equalizer sound bars */
+.music-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2.5px;
+  height: 13px;
+  margin-left: 2px;
+}
+
+.music-bar {
+  width: 2.5px;
+  border-radius: 2px;
+  transition: height 0.25s ease, background-color 0.3s ease;
+}
+
+.music-toggle.playing .music-bar {
+  background-color: var(--gd);
+}
+
+.music-toggle.playing .music-bar:nth-child(1) {
+  animation: soundBar1 0.75s ease-in-out infinite alternate;
+}
+
+.music-toggle.playing .music-bar:nth-child(2) {
+  animation: soundBar2 0.55s ease-in-out infinite alternate 0.15s;
+}
+
+.music-toggle.playing .music-bar:nth-child(3) {
+  animation: soundBar3 0.85s ease-in-out infinite alternate 0.3s;
+}
+
+.music-toggle.paused .music-bar {
+  background-color: #baa7d3;
+  height: 3px !important;
+  animation: none !important;
+}
+
+@keyframes soundBar1 {
+  0% { height: 3px; }
+  100% { height: 12px; }
+}
+
+@keyframes soundBar2 {
+  0% { height: 13px; }
+  100% { height: 4px; }
+}
+
+@keyframes soundBar3 {
+  0% { height: 4px; }
+  100% { height: 11px; }
+}
