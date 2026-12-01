@@ -1,5 +1,5 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react'
-import bgmAudio from '../assets/remo_love_bgm.mp3'
+import bgmAudio from '../assets/jabezmain.m4a'
 
 const MusicPlayer = forwardRef(function MusicPlayer({ className = '' }, ref) {
   const [isPlaying, setIsPlaying] = useState(false)
