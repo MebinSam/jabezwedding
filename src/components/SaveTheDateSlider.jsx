@@ -14,15 +14,15 @@ import dsc08464 from "../assets/DSC08464.jpg";
 
 export function SaveTheDateSlider({ dateText = "7 December 2026" }) {
   const photos = [
-    { id: 1, url: dsc03031, caption: "The First Chapter", tag: "Save The Date" },
-    { id: 2, url: dsc03216, caption: "Forever & Always", tag: dateText },
-    { id: 3, url: dsc03221, caption: "The Journey Begins", tag: "Celebration" },
-    { id: 4, url: dsc03440, caption: "Together in Love", tag: "Save The Date" },
-    { id: 5, url: dsc04650, caption: "Written in Grace", tag: "Two Hearts" },
-    { id: 6, url: dsc05241, caption: "Endless Smiles", tag: "Memories" },
-    { id: 7, url: dsc07010, caption: "Hand in Hand", tag: "Save The Date" },
-    { id: 8, url: dsc08436, caption: "Blessed Together", tag: dateText },
-    { id: 9, url: dsc08464, caption: "Our Forever", tag: "With Love" },
+    { id: 1, url: dsc03031, caption: "We said Yes!", tag: "Engagement" },
+    { id: 2, url: dsc03216, caption: "A future together", tag: "Save the date" },
+    { id: 3, url: dsc03221, caption: "The Journey Begins", tag: "Save the date" },
+    { id: 4, url: dsc03440, caption: "Love before Christ", tag: "Engagement" },
+    { id: 5, url: dsc04650, caption: "Two bodies One soul", tag: "Two become one" },
+    { id: 6, url: dsc05241, caption: "Forever begins", tag: "Save the date" },
+    { id: 7, url: dsc07010, caption: "In his arms", tag: "Engagement" },
+    { id: 8, url: dsc08436, caption: "Blessed Together", tag: "Engagement" },
+    { id: 9, url: dsc08464, caption: "Our Forever", tag: "With Love " },
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
