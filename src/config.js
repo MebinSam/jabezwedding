@@ -16,4 +16,4 @@ export const C = {
   mapsUrl: 'https://maps.app.goo.gl/7CuTHXgv9LWFjYrW6',
 }
 export const couple = `${C.groom.first} & ${C.bride.first}`
-export const bestwishes = ["Aksa ,", " Jeremiah ,", " Joanna"]
+export const bestwishes = [" Jeremiah ,", " Joanna, ","Aksa"]

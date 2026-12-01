@@ -6,7 +6,7 @@ import MusicPlayer from './components/MusicPlayer'
 import Intro from './components/Intro'
 import Invitation from './components/Invitation'
 import DateSection from './components/DateSection'
-import { SaveTheDateSlider } from './components/SaveTheDateSlider'
+import { SaveTheDateSlider } from './components/savethedateslider'
 import Puzzle from './components/Puzzle'
 import Location from './components/Location'
 import { C } from './config'
@@ -32,7 +32,7 @@ export default function App() {
       <main className="mx-auto max-w-[460px]">
         <Invitation />
         <DateSection boom={boom} />
-        <Puzzle boom={boom} />
+        {/* <Puzzle boom={boom} /> */}
         <Rv>
           <SaveTheDateSlider dateText={C.dateText} />
         </Rv>
