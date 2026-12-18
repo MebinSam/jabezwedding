@@ -2,17 +2,21 @@ import { useState } from "react";
 import { motion } from "motion/react";
 import { ChevronLeft, ChevronRight, Heart } from "lucide-react";
 
-import dsc03031 from "../assets/DSC03031.jpg";
+import dsc03031 from "../assets/abin1.jpeg";
 // import dsc03216 from "../assets/DSC03216.JPG";
 // import dsc03221 from "../assets/DSC03221.JPG";
-import dsc03440 from "../assets/DSC03440.jpg";
-import dsc04650 from "../assets/DSC04650.JPG";
-import dsc05241 from "../assets/DSC05241.JPG";
-import dsc07010 from "../assets/DSC07010.jpg";
-import dsc08436 from "../assets/DSC08436.jpg";
-import dsc08464 from "../assets/DSC08464.jpg";
-import future from "../assets/futuretogether.jpeg"
-import journey from "../assets/thejourneybegins.jpeg"
+import dsc03440 from "../assets/abin2.jpeg";
+import dsc04650 from "../assets/abin3.jpeg";
+import dsc05241 from "../assets/abin4.jpeg";
+import dsc07010 from "../assets/abin5.jpeg";
+import dsc08436 from "../assets/abin6.jpeg";
+import dsc08464 from "../assets/abin7.jpeg";
+import future from "../assets/abin8.jpeg"
+import journey from "../assets/abin9.jpeg"
+import abin10 from "../assets/abin10.jpeg"
+import abin11 from "../assets/abin11.jpeg"
+import abin12 from "../assets/abin12.jpeg"
+import abin13 from "../assets/abin13.jpeg"
 
 interface SlidePhoto {
   id: number;
@@ -22,15 +26,19 @@ interface SlidePhoto {
 }
 
 const PHOTOS: SlidePhoto[] = [
-  { id: 1, url: dsc03031, caption: "We said Yes!", tag: "Engagement" },
+  { id: 1, url: dsc03031, caption: "We said Yes!", tag: "Save the date" },
   { id: 2, url: future, caption: "A future together", tag: "Save the date" },
   { id: 3, url: journey, caption: "The Journey Begins", tag: "Save the date" },
-  { id: 4, url: dsc03440, caption: "Love before Christ", tag: "Engagement" },
+  { id: 4, url: dsc03440, caption: "The Best Decision", tag: "Save the date" },
   { id: 5, url: dsc04650, caption: "Two bodies One soul", tag: "Two become one" },
   { id: 6, url: dsc05241, caption: "Forever begins", tag: "Save the date" },
-  { id: 7, url: dsc07010, caption: "In his arms", tag: "Engagement" },
-  { id: 8, url: dsc08436, caption: "Blessed Together", tag: "Engagement" },
+  { id: 7, url: dsc07010, caption: "In his arms", tag: "Save the date" },
+  { id: 8, url: dsc08436, caption: "Blessed Together", tag: "Save the date" },
   { id: 9, url: dsc08464, caption: "Our Forever", tag: "With Love" },
+  { id: 10, url: abin10, caption: "Rooted in love", tag: "Gods Grace" },
+  { id: 11, url: abin11, caption: "My safe place", tag: "With Love" },
+  { id: 12, url: abin12, caption: "Heart to heart", tag: "With Love" },
+  { id: 13, url: abin13, caption: "Our sweetest chapter", tag: "With Love" },
 ];
 
 function getCircularOffset(index: number, currentIndex: number, total: number) {
@@ -45,11 +53,11 @@ export function SaveTheDateSlider({ dateText }: { dateText?: string }) {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const prevSlide = () => {
-    setCurrentIndex((prev) => (prev === 0 ? PHOTOS.length - 1 : prev - 1));
+    setCurrentIndex((prev: number) => (prev === 0 ? PHOTOS.length - 1 : prev - 1));
   };
 
   const nextSlide = () => {
-    setCurrentIndex((prev) => (prev === PHOTOS.length - 1 ? 0 : prev + 1));
+    setCurrentIndex((prev: number) => (prev === PHOTOS.length - 1 ? 0 : prev + 1));
   };
 
   return (
