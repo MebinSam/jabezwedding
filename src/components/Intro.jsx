@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { C, couple } from '../config'
-import frameImg from '../assets/jabezwedcard.avif' // Adjust path to match your folder structure
+import frameImg from '../assets/21_agustus_9.jpg' // Adjust path to match your folder structure
 
 export default function Intro({ onDone, onOpenEnvelope }) {
   const [open, setOpen] = useState(false)

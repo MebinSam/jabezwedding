@@ -1,6 +1,6 @@
 import React from 'react'
 import { createRoot } from 'react-dom/client'
-import photo from './assets/couple.jpeg'
+import photo from './assets/abin1.jpeg'
 import './index.css'
 import App from './App.jsx'
 

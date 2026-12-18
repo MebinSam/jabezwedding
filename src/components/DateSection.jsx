@@ -7,13 +7,19 @@ function Scratch({ boom }) {
   const s = useRef({ down: false, n: 0, done: false })
   const [gone, setGone] = useState(false)
 
-  useEffect(() => {
+useEffect(() => {
     const g = ref.current.getContext('2d')
     g.globalCompositeOperation = 'source-over'
     const gr = g.createLinearGradient(0, 0, 480, 240)
-    gr.addColorStop(0, '#c9b0e8'); gr.addColorStop(0.35, '#f4ecfc'); gr.addColorStop(0.6, '#b79adf'); gr.addColorStop(1, '#e6d8f6')
-    g.fillStyle = gr; g.fillRect(0, 0, 480, 240)
-    g.fillStyle = 'rgba(91,45,143,.75)'; g.font = '600 26px Montserrat,sans-serif'; g.textAlign = 'center'
+    gr.addColorStop(0, '#e8b3ab')
+    gr.addColorStop(0.35, '#fff5f3')
+    gr.addColorStop(0.65, '#d7887e')
+    gr.addColorStop(1, '#f9dcd7')
+    g.fillStyle = gr
+    g.fillRect(0, 0, 480, 240)
+    g.fillStyle = 'rgba(158,66,59,.85)'
+    g.font = '600 26px Montserrat,sans-serif'
+    g.textAlign = 'center'
     g.fillText('✦ SCRATCH HERE ✦', 240, 132)
   }, [])
 
