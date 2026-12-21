@@ -310,6 +310,11 @@ h2 {
   font: 400 clamp(54px, 17vw, 76px)/1 "Great Vibes", cursive;
   color: var(--pu);
   margin: 6px 0;
+  text-transform: capitalize !important;
+}
+
+.nm::first-letter {
+  text-transform: uppercase;
 }
 .full {
   font: 600 11px Montserrat;

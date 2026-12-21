@@ -12,11 +12,12 @@ export default function Invitation() {
       <Rv className="full">{g.rest}</Rv>
 <Rv as="p" className="par" style={{ marginTop: 14 }}>
   <small>Son of</small>{g.father} &amp; {g.mother}
+  <small>{g.address}</small>
 </Rv>
       <Rv className="amp">and</Rv>
       <Rv className="nm" d={0.36}>{b.first}</Rv>
       <Rv className="full">{b.rest}</Rv>
-      <Rv as="p" className="par"><small>Daughter of</small>{b.father} &amp; {b.mother}</Rv>
+      <Rv as="p" className="par"><small>Daughter of</small>{b.father} &amp; {b.mother} <small>{b.address}</small></Rv>
       {/* <Rv as="p" className="par" style={{ marginTop: 0 }}><small>Son of</small>{g.father} &amp; {g.mother}</Rv> */}
       <Rv className="orn">✦</Rv>
       {/* <Rv as="p" className="par"><small>Daughter of</small>{b.father} &amp; {b.mother}</Rv> */}
