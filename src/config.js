@@ -1,7 +1,7 @@
 // Edit everything about the invitation here.
 export const C = {
-  groom: { first: 'Abin', rest: 'K.L Xavier', father: 'Mr. K.L Xavier', mother: 'Mrs. Jessy Xavier' },
-  bride: { first: 'Abhirami', rest: 'Chandran T.N', father: 'Mr. Chandran T.N', mother: 'Mrs. Rathna Bai(Late)' },
+  groom: { first: 'Abin', rest: 'Xavier', father: 'Mr. K.L Xavier', mother: 'Mrs. Jessy Xavier' , address: "Kolambayil House, Alppara, Kannara P.O"},
+  bride: { first: 'Abhirami', rest: 'T.C', father: 'Mr. Chandran T.N', mother: 'Mrs. Rathna Bai(Late)', address: "Thathupurayil House, Kannara P.O, Companipadi" },
   initials: 'A&A',
   weekday: 'Sunday',
   dateText: '17 January 2027',
